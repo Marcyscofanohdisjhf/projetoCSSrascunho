@@ -20,7 +20,7 @@ header{
 }
 
 header h1{
-    color: wheat;
+    color: white;
     position: relative;
 }
 
@@ -41,7 +41,7 @@ header nav{
 
 header nav a{
     font-size: 14px;
-    color: wheat;
+    color: white;
     text-decoration: none;
 }
 
@@ -88,7 +88,7 @@ header h1::after{
     width: 200px;
     height: 200px;
     border-radius: 50%;
-    border: 4px solid wheat;
+    border: 4px solid white;
 }
 
 .texto h2{
@@ -272,4 +272,44 @@ section{
 .botao:hover{
     background-color: #ffc3f7;
     transform: scale(1.05);
+}
+
+/*-----------------------------------------------------------*/
+
+@media (max-width: 600px){
+    .sessão{
+        padding: 20px;
+    }
+
+    .sub-sessão{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .texto h2::after{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .testo p{
+        width: 100%;
+        max-width: 100%
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px){
+    section{
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+    }
+
+    .hobbies,.topLivros{
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        width: 100%;
+        max-width: 450px;
+        gap: 10px;
+    }
 }
